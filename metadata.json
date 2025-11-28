@@ -1,0 +1,7 @@
+{
+  "name": "Clara - AI Language Tutor",
+  "description": "A real-time voice-based language learning partner powered by Gemini Live API. Practice conversations naturally with an AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
